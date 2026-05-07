@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concientización: Violencia de Género y Sexual | EPOAN4</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-purple: #6a1b9a;
+            --accent-pink: #ad1457;
+            --dark-bg: #0d0d0e;
+            --card-bg: #1a1a1c;
+            --text-main: #f5f5f5;
+            --text-dim: #b0b0b0;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--dark-bg); color: var(--text-main); line-height: 1.7; }
+
+        header {
+            padding: 100px 20px;
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), 
+                        url('https://images.unsplash.com/photo-1509099836639-18ba1795216d?q=80&w=1200');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            border-bottom: 4px solid var(--primary-purple);
+        }
+
+        header h1 { 
+            font-size: clamp(2rem, 7vw, 3.5rem);
+            color: #fff; 
+            text-transform: uppercase; 
+            letter-spacing: 5px;
+            margin-bottom: 15px;
+        }
+
+        .container { max-width: 950px; margin: 40px auto; padding: 0 20px; }
+
+        .card {
+            background: var(--card-bg);
+            padding: clamp(25px, 6vw, 45px);
+            border-radius: 15px;
+            margin-bottom: 40px;
+            border: 1px solid #2a2a2d;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+
+        h2 { color: var(--primary-purple); font-size: 1.8rem; margin-bottom: 25px; display: flex; align-items: center; }
+        h2::before { content: ""; width: 5px; height: 30px; background: var(--accent-pink); margin-right: 15px; border-radius: 3px; }
+
+        p { margin-bottom: 18px; color: var(--text-dim); text-align: justify; font-size: 1.05rem; }
+
+        .highlight-box {
+            background: #231131;
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 5px solid var(--primary-purple);
+            margin: 25px 0;
+        }
+
+        .image-placeholder {
+            width: 100%;
+            height: 300px;
+            background-color: #222;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            border: 1px solid #333;
+        }
+        
+        .image-placeholder img { width: 100%; height: 100%; object-fit: cover; opacity: 0.8; }
+
+        .grid-info { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 20px; }
+        .grid-item { background: #111; padding: 20px; border-radius: 10px; border: 1px solid #333; }
+        .grid-item strong { color: var(--accent-pink); display: block; margin-bottom: 10px; font-size: 1.1rem; }
+
+        .emergency-box {
+            background: linear-gradient(45deg, #4a148c, #880e4f);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 30px;
+        }
+        .emergency-num { font-size: 2.5rem; font-weight: bold; display: block; margin: 10px 0; letter-spacing: 3px; }
+
+        /* Estilos del Botón de Sitio Web */
+        .btn-container { text-align: center; margin-top: 20px; }
+        .btn-link {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: transparent;
+            color: #fff;
+            border: 2px solid var(--accent-pink);
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+        }
+        .btn-link:hover {
+            background-color: var(--accent-pink);
+            box-shadow: 0 0 20px rgba(173, 20, 87, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .phrase-card {
+            text-align: center;
+            padding: 50px 20px;
+            background: transparent;
+        }
+        .phrase-card blockquote {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-style: italic;
+            color: #fff;
+            position: relative;
+        }
+
+        /* FICHA TÉCNICA */
+        .credits-card {
+            background: #111;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            border-top: 3px solid var(--primary-purple);
+            margin-top: 60px;
+        }
+        .info-grid-tech { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+        .info-item-tech { flex: 1; min-width: 250px; margin-bottom: 15px; }
+        .info-item-tech span { display: block; color: var(--text-dim); font-size: 0.65rem; text-transform: uppercase; margin-bottom: 5px; }
+        .info-item-tech p { color: #fff; font-weight: bold; text-align: center; margin: 0; font-size: 0.85rem; }
+
+        footer { padding: 40px; text-align: center; font-size: 0.8rem; color: #666; border-top: 1px solid #222; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Rompe el Silencio</h1>
+        <p style="color: var(--accent-pink); font-weight: bold; letter-spacing: 3px;">PREVENCIÓN DE LA VIOLENCIA DE GÉNERO Y SEXUAL</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="card">
+            <h2>¿Qué es la violencia de género sexual?</h2>
+            <div class="image-placeholder">
+                <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?q=80&w=1000" alt="Concientización social">
+            </div>
+            <p>Es cualquier acto de naturaleza sexual no consentido o impuesto por la fuerza, la coacción o el engaño. Incluye desde el acoso verbal hasta agresiones físicas graves. Se basa en una estructura de poder donde se utiliza la sexualidad como herramienta de control y humillación.</p>
+            <div class="highlight-box">
+                <strong>Punto Clave:</strong> El consentimiento debe ser libre, entusiasta y puede ser retirado en cualquier momento. Sin un "SÍ" claro, es violencia.
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Ejemplos de violencia</h2>
+            <p>La violencia sexual no siempre es evidente; puede manifestarse de formas "normalizadas" en la sociedad:</p>
+            <div class="grid-info">
+                <div class="grid-item">
+                    <strong>Acoso Callejero</strong>
+                    <p>Comentarios, silbidos o tocamientos no deseados en el espacio público que vulneran la seguridad.</p>
+                </div>
+                <div class="grid-item">
+                    <strong>Violencia Digital</strong>
+                    <p>Difusión de imágenes íntimas sin consentimiento o el uso de redes sociales para hostigar sexualmente.</p>
+                </div>
+                <div class="grid-item">
+                    <strong>Coacción en la Pareja</strong>
+                    <p>Presionar a la pareja para realizar actos sexuales bajo chantaje emocional o amenazas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>¿Cómo prevenirlo?</h2>
+            <p>La prevención es una tarea colectiva que empieza con la educación y la empatía:</p>
+            <ul style="margin-left: 20px; color: var(--text-dim); margin-bottom: 20px;">
+                <li style="margin-bottom: 10px;"><span style="color: var(--accent-pink); font-weight: bold;">Educación Integral:</span> Aprender sobre límites y respeto desde edades tempranas.</li>
+                <li style="margin-bottom: 10px;"><span style="color: var(--accent-pink); font-weight: bold;">Cuestionar la Cultura:</span> No callar ante "chistes" o comentarios que denigran a la mujer.</li>
+                <li style="margin-bottom: 10px;"><span style="color: var(--accent-pink); font-weight: bold;">Redes de Apoyo:</span> Creer siempre a las víctimas y ofrecer acompañamiento sin juzgar.</li>
+            </ul>
+            <div class="image-placeholder">
+                <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?q=80&w=1000" alt="Solidaridad">
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Ayuda y Contacto</h2>
+            <p>Si te encuentras en una situación de riesgo o conoces a alguien que lo esté, no dudes en contactar a los profesionales. En México existen redes de apoyo gratuitas y confidenciales:</p>
+            <div class="emergency-box">
+                <p>EMERGENCIA NACIONAL</p>
+                <span class="emergency-num">911</span>
+                <p>LÍNEA MUJERES (CDMX/EDOMEX)</p>
+                <span class="emergency-num">55 5658 1111</span>
+            </div>
+            <p style="margin-top: 20px; text-align: center;">También puedes acudir a la <strong>UAVIG (Unidad de Atención a Víctimas)</strong> en Nezahualcóyotl.</p>
+            
+            <div class="btn-container">
+                <a href="https://www.gob.mx/conavim" target="_blank" class="btn-link">Más información oficial</a>
+            </div>
+        </section>
+
+        <section class="phrase-card">
+            <blockquote>
+                "No dejes que tu voz se apague; tu fuerza nace de la verdad. Florecerás de nuevo, porque tú eres la dueña de tu destino y de tu cuerpo."
+            </blockquote>
+        </section>
+
+        <section class="credits-card">
+            <h3>Ficha Técnica</h3>
+            <div class="info-grid-tech">
+                <div class="info-item-tech">
+                    <span>Institución</span>
+                    <p>ESCUELA PREPARATORIA OFICIAL ANEXA A LA NORMAL 4 DE NEZAHUALCÓYOTL</p>
+                </div>
+                <div class="info-item-tech">
+                    <span>Profesora</span>
+                    <p>FERNÁNDEZ FERRER CLAUDIA FABIOLA</p>
+                </div>
+            </div>
+            <div class="info-grid-tech" style="margin-top: 20px; border-top: 1px solid #222; padding-top: 20px;">
+                <div class="info-item-tech">
+                    <span>Integrantes</span>
+                    <p>GONZÁLEZ NUÑEZ VICTOR MANUEL</p>
+                    <p>MENDOZA ARELLANO ANGEL GEOVANNI</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        &copy; 2026 Proyecto de Concientización Social | EPOAN4
+    </footer>
+
+</body>
+</html>
